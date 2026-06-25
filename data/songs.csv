@@ -1,0 +1,66 @@
+id,title,artist,album,genre,mood,tempo,energy,danceability,valence,year,duration
+1,Shape of You,Ed Sheeran,Divide,Pop,Happy,0.65,0.82,0.83,0.93,2017,234
+2,Blinding Lights,The Weeknd,After Hours,Pop,Energetic,0.72,0.73,0.51,0.81,2020,201
+3,Someone Like You,Adele,21,Pop,Sad,0.48,0.41,0.31,0.18,2011,285
+4,Happy,Pharrell Williams,G I R L,Pop,Happy,0.64,0.82,0.87,0.96,2013,233
+5,Stay With Me,Sam Smith,In The Lonely Hour,Pop,Romantic,0.42,0.42,0.45,0.18,2014,172
+6,Levitating,Dua Lipa,Future Nostalgia,Pop,Energetic,0.70,0.69,0.70,0.72,2020,203
+7,Bohemian Rhapsody,Queen,A Night at the Opera,Rock,Energetic,0.56,0.74,0.39,0.22,1975,355
+8,Hotel California,Eagles,Hotel California,Rock,Melancholic,0.55,0.58,0.47,0.35,1977,391
+9,Stairway to Heaven,Led Zeppelin,Led Zeppelin IV,Rock,Calm,0.50,0.62,0.30,0.25,1971,482
+10,Sweet Child O Mine,Guns N Roses,Appetite for Destruction,Rock,Happy,0.62,0.78,0.52,0.65,1987,356
+11,Wonderwall,Oasis,Morning Glory,Rock,Romantic,0.53,0.51,0.41,0.55,1995,258
+12,Smells Like Teen Spirit,Nirvana,Nevermind,Rock,Energetic,0.65,0.91,0.55,0.40,1991,301
+13,Take Five,Dave Brubeck,Time Out,Jazz,Calm,0.57,0.34,0.58,0.52,1959,324
+14,So What,Miles Davis,Kind of Blue,Jazz,Calm,0.54,0.28,0.42,0.45,1959,562
+15,Fly Me to the Moon,Frank Sinatra,It Might as Well Be Swing,Jazz,Romantic,0.48,0.35,0.55,0.75,1964,149
+16,Autumn Leaves,Chet Baker,Chet Baker Sings,Jazz,Melancholic,0.45,0.22,0.35,0.28,1956,200
+17,Moonlight Sonata,Beethoven,Piano Sonata No 14,Classical,Melancholic,0.35,0.20,0.15,0.12,1801,900
+18,Four Seasons Spring,Vivaldi,The Four Seasons,Classical,Happy,0.55,0.55,0.35,0.78,1723,625
+19,Clair de Lune,Debussy,Suite Bergamasque,Classical,Calm,0.30,0.15,0.12,0.35,1905,300
+20,Canon in D,Pachelbel,Canon and Gigue,Classical,Romantic,0.42,0.30,0.22,0.65,1680,360
+21,Lose Yourself,Eminem,8 Mile Soundtrack,Hip-Hop,Energetic,0.53,0.81,0.59,0.25,2002,326
+22,Gods Plan,Drake,Scorpion,Hip-Hop,Happy,0.55,0.63,0.72,0.68,2018,199
+23,Sicko Mode,Travis Scott,Astroworld,Hip-Hop,Energetic,0.62,0.73,0.63,0.35,2018,312
+24,Old Town Road,Lil Nas X,7 EP,Hip-Hop,Happy,0.58,0.62,0.71,0.80,2019,113
+25,Levels,Avicii,True,Electronic,Energetic,0.72,0.88,0.80,0.85,2011,203
+26,Titanium,David Guetta,Nothing but the Beat,Electronic,Energetic,0.70,0.82,0.70,0.50,2011,245
+27,Lean On,Major Lazer,Peace Is the Mission,Electronic,Happy,0.66,0.70,0.78,0.75,2015,176
+28,Thinking Out Loud,Ed Sheeran,X,R&B,Romantic,0.52,0.44,0.62,0.70,2014,281
+29,All of Me,John Legend,Love in the Future,R&B,Romantic,0.48,0.35,0.50,0.65,2013,269
+30,Halo,Beyonce,I Am Sasha Fierce,R&B,Romantic,0.50,0.52,0.48,0.58,2008,261
+31,Take Me Home Country Roads,John Denver,Poems Prayers and Promises,Country,Happy,0.52,0.45,0.50,0.80,1971,197
+32,Jolene,Dolly Parton,Jolene Album,Country,Sad,0.55,0.50,0.55,0.35,1973,162
+33,Enter Sandman,Metallica,Metallica Black Album,Metal,Energetic,0.70,0.92,0.40,0.20,1991,332
+34,Nothing Else Matters,Metallica,Metallica Black Album,Metal,Sad,0.48,0.45,0.28,0.18,1991,388
+35,Somebody That I Used to Know,Gotye,Making Mirrors,Indie,Sad,0.55,0.55,0.58,0.35,2011,244
+36,Ho Hey,Lumineers,The Lumineers,Indie,Happy,0.52,0.55,0.62,0.75,2012,163
+37,Electric Feel,MGMT,Oracular Spectacular,Indie,Happy,0.58,0.62,0.70,0.72,2007,229
+38,Tum Hi Ho,Arijit Singh,Aashiqui 2,Bollywood,Romantic,0.45,0.48,0.42,0.60,2013,261
+39,Channa Mereya,Arijit Singh,Ae Dil Hai Mushkil,Bollywood,Sad,0.42,0.40,0.35,0.20,2016,289
+40,Tere Bina,A R Rahman,Guru,Bollywood,Romantic,0.48,0.38,0.40,0.55,2007,330
+41,Kal Ho Naa Ho,Sonu Nigam,Kal Ho Naa Ho,Bollywood,Happy,0.58,0.65,0.60,0.82,2003,332
+42,Chaiyya Chaiyya,Sukhwinder Singh,Dil Se,Bollywood,Energetic,0.72,0.85,0.82,0.78,1998,372
+43,Tujhe Dekha To,Kumar Sanu,DDLJ,Bollywood,Romantic,0.50,0.45,0.48,0.72,1995,310
+44,Kabira,Arijit Singh,Yeh Jawaani Hai Deewani,Bollywood,Melancholic,0.48,0.50,0.45,0.30,2013,247
+45,Kesariya,Arijit Singh,Brahmastra,Bollywood,Romantic,0.50,0.52,0.55,0.68,2022,268
+46,Kun Faya Kun,A R Rahman,Rockstar,Bollywood,Calm,0.38,0.25,0.20,0.45,2011,468
+47,Rang De Basanti,Daler Mehndi,Rang De Basanti,Bollywood,Energetic,0.68,0.80,0.72,0.65,2006,358
+48,Ilahi,Arijit Singh,Yeh Jawaani Hai Deewani,Bollywood,Happy,0.60,0.62,0.65,0.80,2013,220
+49,Ae Dil Hai Mushkil,Arijit Singh,Ae Dil Hai Mushkil,Bollywood,Sad,0.45,0.42,0.38,0.22,2016,272
+50,Gallan Goodiyaan,Shankar Mahadevan,Dil Dhadakne Do,Bollywood,Happy,0.70,0.78,0.85,0.90,2015,295
+51,Tera Ban Jaunga,Akhil Sachdeva,Kabir Singh,Bollywood,Romantic,0.44,0.40,0.38,0.55,2019,233
+52,Badtameez Dil,Benny Dayal,Yeh Jawaani Hai Deewani,Bollywood,Energetic,0.75,0.88,0.85,0.82,2013,241
+53,Gerua,Arijit Singh,Dilwale,Bollywood,Romantic,0.46,0.45,0.40,0.62,2015,310
+54,Dil Diyan Gallan,Atif Aslam,Tiger Zinda Hai,Bollywood,Romantic,0.42,0.38,0.35,0.58,2017,268
+55,Khairiyat,Arijit Singh,Chhichhore,Bollywood,Sad,0.40,0.35,0.30,0.18,2019,280
+56,Mast Magan,Arijit Singh,2 States,Bollywood,Romantic,0.44,0.42,0.40,0.52,2014,255
+57,London Thumakda,Labh Janjua,Queen,Bollywood,Happy,0.72,0.82,0.88,0.92,2014,210
+58,Zingaat,Ajay-Atul,Dhadak,Bollywood,Energetic,0.78,0.90,0.90,0.85,2018,215
+59,Phir Bhi Tumko Chaahunga,Arijit Singh,Half Girlfriend,Bollywood,Sad,0.42,0.38,0.32,0.15,2017,294
+60,Kar Gayi Chull,Badshah,Kapoor and Sons,Bollywood,Energetic,0.74,0.85,0.88,0.80,2016,196
+61,Raabta,Arijit Singh,Agent Vinod,Bollywood,Romantic,0.46,0.44,0.42,0.50,2012,305
+62,Nashe Si Chadh Gayi,Arijit Singh,Befikre,Bollywood,Happy,0.68,0.72,0.78,0.75,2016,245
+63,Bulleya,Amit Mishra,Ae Dil Hai Mushkil,Bollywood,Melancholic,0.52,0.58,0.50,0.35,2016,352
+64,Agar Tum Saath Ho,Arijit Singh,Tamasha,Bollywood,Sad,0.38,0.32,0.28,0.12,2015,348
+65,Kala Chashma,Amar Arshi,Baar Baar Dekho,Bollywood,Energetic,0.76,0.88,0.90,0.88,2016,235
