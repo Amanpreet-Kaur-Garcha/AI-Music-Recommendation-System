@@ -152,7 +152,15 @@ http://127.0.0.1:5000
 
 ## Screenshots
 
-(Add screenshots here)
+### Home Page
+<img width="1920" height="946" alt="image" src="https://github.com/user-attachments/assets/e6c59631-55a8-4212-b1ec-6c73b7463f36" />
+<img width="1920" height="941" alt="image" src="https://github.com/user-attachments/assets/7813bbaf-96dd-4913-8994-e0b8488e4bbc" />
+
+### Recommendations generated
+<img width="1920" height="948" alt="image" src="https://github.com/user-attachments/assets/9d865116-16aa-4a84-94d9-f82319a17f4d" />
+
+### Song details modal
+<img width="1920" height="944" alt="image" src="https://github.com/user-attachments/assets/d0d95bb0-39e0-4b0c-b19e-3002ebc1670e" />
 
 ---
 
